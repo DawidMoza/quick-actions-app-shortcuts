@@ -67,6 +67,8 @@ See [docs/TESTING.md](docs/TESTING.md) for the full checklist.
 - Version lives in `addons/QuickActionsAppShortcutsPlugin/plugin.cfg`.
 - Tag releases as `v0.1.0`, `v0.2.0`, … (semver).
 - Pushing a `v*` tag runs [.github/workflows/release.yml](.github/workflows/release.yml) and publishes a zip.
+- To test the release build without publishing, run **Actions → Release → Run workflow** on `main`.
+  This builds both native libraries and verifies the zip and checksum.
 - Before tagging, update the plugin version, README badge, demo Android/iOS versions,
   and [CHANGELOG.md](CHANGELOG.md), then sync addon docs. The release workflow rejects
   tags that do not match `plugin.cfg`.
